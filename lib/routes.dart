@@ -9,8 +9,13 @@ class AppRoutes {
   static const String detail = '/detail';
 
   static Map<String, WidgetBuilder> get routes => {
-        home: (_) => const HomePage(),
+        home: (context) => const HomePage(),
         list: (context) => const ListPage(),
-        detail: (context) => const DetailPage(),
+        detail: (context) {
+          final list = ModalRoute.of(context)!.settings.arguments as List;
+          final text = list[1];
+          final index = list.first;
+          return DetailPage(index, text);
+        },
       };
 }

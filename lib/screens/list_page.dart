@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_examen/routes.dart';
 import 'detail_page.dart';
 
 class ListPage extends StatelessWidget {
@@ -31,12 +32,8 @@ class ListPage extends StatelessWidget {
                   title: Text('Elemento $index: ${_items[index]}'),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => Home(),
-                      ),
-                    );
+                    Navigator.pushNamed(context, AppRoutes.detail,
+                        arguments: [index, _items[index]]);
                   },
                 );
               },
