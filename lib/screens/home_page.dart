@@ -23,31 +23,29 @@ class _HomePageState extends State<HomePage> {
             child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
+            Image(image: AssetImage('')),
             // Row con la imagen del usuario y el container con los textos
             Row(
               spacing: 5,
-              crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 // Imagen del usuario
-                Image(
-                  image: AssetImage('justinpage.com/usericon.png'),
-                  width: 40,
-                  height: 40,
-                ),
+                Icon(Icons.person),
                 // Container con textos
                 Container(
                     padding: EdgeInsets.all(5),
                     decoration: BoxDecoration(
-                        color: const Color.fromARGB(255, 99, 98, 98)),
+                        color: const Color.fromARGB(255, 204, 204, 204)),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.center,
                       children: [
                         Text('Texto 1',
-                            style:
-                                TextStyle(fontSize: 10, color: Colors.black12)),
+                            style: TextStyle(
+                                fontSize: 10,
+                                color: const Color.fromARGB(255, 0, 0, 0))),
                         Text('Texto 2',
-                            style:
-                                TextStyle(fontSize: 10, color: Colors.black12))
+                            style: TextStyle(
+                                fontSize: 10,
+                                color: const Color.fromARGB(255, 0, 0, 0)))
                       ],
                     ))
               ],
